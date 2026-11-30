@@ -95,6 +95,16 @@ document.querySelectorAll('.btn-detail').forEach(button => {
     modalPrice.textContent = button.dataset.price;
     modalText.textContent = button.dataset.desc;
     modalImg.src = button.dataset.img;
+    const modalShopee = document.getElementById('modalShopee');
+    const shopeeProductLinks = {
+      'Iced Cafe Latte': 'https://shopee.co.id/Iced-Cafe-Latte-i.531287489.51872430952',
+      'Cappuccino': 'https://shopee.co.id/Cappuccino-i.531287489.57072400870',
+      'V60 Pour Over': 'https://shopee.co.id/V60-Pour-Over-i.531287489.43237094414',
+      'Iced Matcha Latte': 'https://shopee.co.id/Iced-Matcha-Latte-i.531287489.51122359737',
+      'Caramel Macchiato': 'https://shopee.co.id/Caramel-Macchiato-i.531287489.54372403990',
+      'Iced Americano': 'https://shopee.co.id/Iced-Americano-i.531287489.49322398695'
+    };
+    modalShopee.href = shopeeProductLinks[button.dataset.title] || 'https://shopee.co.id/shop/531287489';
     modal.classList.add('show');
     modal.setAttribute('aria-hidden', 'false');
   });

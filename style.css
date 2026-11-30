@@ -22,3 +22,11 @@ h1,h2,h3{font-family:'Playfair Display',serif}.hero h1{font-size:clamp(45px,6vw,
 @media(max-width:900px){.nav-menu{gap:18px}.about-grid{gap:45px}.product-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{gap:35px}}
 @media(max-width:700px){.site-header{height:70px;padding:0 6%}.hamburger{display:block}.nav-menu{position:absolute;top:70px;left:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:24px;padding:0;background:var(--surface);max-height:0;overflow:hidden;transition:max-height .3s,padding .3s;box-shadow:var(--shadow)}.nav-menu.active{max-height:360px;padding:28px 0}.nav-menu a{font-size:14px}.hero{height:650px;min-height:600px;background-position:60% center}.hero h1{font-size:48px}.hero-note{font-size:8px}.section{padding:75px 0}.about-grid{grid-template-columns:1fr;gap:40px}.about-image-wrap img{height:360px}.section-top{display:block}.section-intro{margin-top:15px}.product-grid{gap:14px}.product-image{height:210px}.product-info{padding:14px}.product-info h3{font-size:17px}.product-bottom{align-items:flex-start;flex-direction:column}.slider-container{height:350px}.slide-caption{left:25px;bottom:35px;right:20px}.slide-caption strong{font-size:19px}.contact-grid{grid-template-columns:1fr;gap:40px}.contact-form-box{padding:25px}.modal-content{grid-template-columns:1fr;max-height:90vh;overflow:auto}.modal-content>img{height:230px;min-height:0}.modal-desc{padding:25px}.modal-desc h3{font-size:23px}}
 @media(max-width:420px){.product-grid{grid-template-columns:1fr}.product-image{height:270px}.hero h1{font-size:41px}.filter-btn{padding:8px 12px;font-size:10px}.about-image-wrap{padding-right:18px}.image-stamp{right:-5px;width:82px;height:82px}}
+
+/* TOMBOL PENCARIAN SHOPEE */
+.product-bottom{flex-wrap:wrap}
+.btn-shopee{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#ee4d2d;color:#fff;border:0;padding:9px 12px;font-size:10px;font-weight:700;text-decoration:none;cursor:pointer;transition:.2s}
+.btn-shopee:hover{background:#d83d20;transform:translateY(-2px)}
+.modal-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.modal-shopee{padding:14px 16px}
+@media(max-width:700px){.product-bottom{flex-direction:row;align-items:center}.btn-shopee{padding:9px 10px}}
